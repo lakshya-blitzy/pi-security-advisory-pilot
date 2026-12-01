@@ -1,0 +1,13 @@
+{
+  "repository_name": "pi-security-advisory-pilot",
+  "scope": "single-repository pilot",
+  "manifest_count": 1,
+  "candidate_advisory_ids": [
+    "CVE-2022-28347",
+    "CVE-2025-64459",
+    "CVE-2025-71176"
+  ],
+  "candidate_advisory_count": 3,
+  "guaranteed_scanner_findings": false,
+  "next_step": "Run one staging scan; expand only based on actual reported advisory IDs."
+}

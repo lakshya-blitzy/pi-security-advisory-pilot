@@ -1,0 +1,5 @@
+# QA-only advisory detection pilot.
+# Do not install these dependencies or deploy this project.
+# Versions are deliberately pinned to versions reported/selected for advisory validation.
+Django==2.2.0
+pytest==8.3.3

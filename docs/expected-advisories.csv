@@ -1,0 +1,4 @@
+advisory_id,ecosystem,package,candidate_version,validation_note,reference
+CVE-2022-28347,PyPI,Django,2.2.0,Candidate; OSV lists Django 2.2.x affected before 2.2.28,https://osv.dev/vulnerability/CVE-2022-28347
+CVE-2025-64459,PyPI,Django,2.2.0,"Candidate with caveat: GitHub Advisory range is broad, while official Django notice says unsupported older series may also be affected",https://github.com/advisories/GHSA-frmv-pr5f-9mcr
+CVE-2025-71176,PyPI,pytest,8.3.3,Candidate; affected versions are before 9.0.3,https://advisories.gitlab.com/pypi/pytest/CVE-2025-71176/
